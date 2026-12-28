@@ -1,0 +1,139 @@
+1
+00:00:00,000 --> 00:00:02,467
+You can shade just two stops.
+
+2
+00:00:02,467 --> 00:00:04,450
+Which two would you pick?
+
+3
+00:00:04,450 --> 00:00:06,900
+Market and Library are busiest.
+
+4
+00:00:06,900 --> 00:00:09,350
+Look again at nine in the morning.
+
+5
+00:00:09,350 --> 00:00:11,817
+Library already gets shade.
+
+6
+00:00:11,817 --> 00:00:14,267
+Gardens has fewer riders.
+
+7
+00:00:14,267 --> 00:00:16,717
+All twelve samples there show sun.
+
+8
+00:00:16,717 --> 00:00:19,317
+ShadeShift tests all six pairs.
+
+9
+00:00:19,317 --> 00:00:21,750
+Each pair costs the same.
+
+10
+00:00:21,750 --> 00:00:24,200
+We model a sample sun path.
+
+11
+00:00:24,200 --> 00:00:26,633
+Azimuth gives the direction.
+
+12
+00:00:26,633 --> 00:00:29,083
+Lower sun means longer shadows.
+
+13
+00:00:29,083 --> 00:00:31,550
+We check each stop every five minutes.
+
+14
+00:00:31,550 --> 00:00:33,817
+Assume a six-minute wait.
+
+15
+00:00:33,817 --> 00:00:37,250
+Ten riders in sun count as 60 passenger-minutes.
+
+16
+00:00:37,250 --> 00:00:39,700
+Shade Market and Gardens.
+
+17
+00:00:39,700 --> 00:00:42,500
+That leaves 48 minutes exposed.
+
+18
+00:00:42,500 --> 00:00:45,367
+Busiest first leaves 216.
+
+19
+00:00:45,367 --> 00:00:47,817
+Now switch to three in the afternoon.
+
+20
+00:00:47,817 --> 00:00:50,267
+The buildings shade the other side.
+
+21
+00:00:50,267 --> 00:00:52,800
+Library and Arcade are the best pair.
+
+22
+00:00:52,800 --> 00:00:55,250
+They leave zero uncovered minutes.
+
+23
+00:00:55,250 --> 00:00:57,933
+Busiest first leaves 180.
+
+24
+00:00:57,933 --> 00:01:00,033
+But shelters stay put.
+
+25
+00:01:00,033 --> 00:01:02,483
+Choose one pair for both hours.
+
+26
+00:01:02,483 --> 00:01:04,983
+Market and Library come out on top.
+
+27
+00:01:04,983 --> 00:01:07,633
+They tie at 396.
+
+28
+00:01:07,633 --> 00:01:10,833
+Try rider counts 20% higher or lower.
+
+29
+00:01:10,833 --> 00:01:13,983
+Another pair wins in 4 of 16 cases.
+
+30
+00:01:13,983 --> 00:01:16,433
+Now double the riders at Arcade.
+
+31
+00:01:16,433 --> 00:01:18,767
+Change 30 to 60.
+
+32
+00:01:18,767 --> 00:01:21,200
+Arcade replaces Library.
+
+33
+00:01:21,200 --> 00:01:23,083
+This block is fictional.
+
+34
+00:01:23,083 --> 00:01:25,683
+Check local shadows and rider counts.
+
+35
+00:01:25,683 --> 00:01:27,800
+Then decide where to build.
