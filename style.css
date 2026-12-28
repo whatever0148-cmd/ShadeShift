@@ -1,0 +1,71 @@
+*{box-sizing:border-box}
+:root{--ink:#163e39;--dark:#113d36;--muted:#536860;--line:#d3d4c6;--paper:#faf8ee;--gold:#ffd153;--sun:#ba4e26;color:var(--ink);background:var(--paper);font:16px/1.45 "Helvetica Neue",Arial,sans-serif;font-variant-numeric:tabular-nums}
+body{margin:auto;max-width:1680px}
+button,input{font:inherit;color:inherit}
+button{background:transparent;border:0;cursor:pointer;min-height:44px;font-weight:600;padding:0 12px}
+button:hover{background:#e8e9db}
+:focus-visible{outline:3px solid #a83a10;outline-offset:3px}
+header,.bar,.legend,.head,.budget,.sun,.brand,#reset,.times,.legend span{display:flex;align-items:center}
+header{height:82px;padding:0 3%;border-bottom:1px solid var(--ink);gap:18px}
+.brand{font:700 37px Georgia,serif;letter-spacing:-1.8px;gap:9px}
+.subtitle{border-left:1px solid #b9beae;padding-left:18px;color:var(--muted);font-size:15px}
+#method{margin-left:auto}
+#reset{gap:8px;border:1px solid #b1bbad;border-radius:6px}
+main{display:grid;grid-template-columns:minmax(0,1fr) clamp(385px,31vw,475px)}
+.atlas{display:flex;flex-direction:column;min-width:0;background:#f4f1e4;position:relative;isolation:isolate}
+.atlas:before{content:"";position:absolute;inset:0;z-index:-1;background-image:radial-gradient(#68745925 .8px,transparent 1px);background-size:19px 19px}
+.bar,.legend,.budget,.head{justify-content:space-between}
+.bar{padding:25px 4% 0;gap:8px}
+.times{border:1px solid #a4ae9e;padding:3px;background:var(--paper);border-radius:9px}
+.times button{border-radius:6px;padding:0 clamp(12px,1.7vw,26px)}
+.times [aria-pressed=true]{background:var(--dark);color:white}
+.sun{gap:10px;font-size:14px;color:var(--muted)}
+.sun b{display:block;color:var(--ink)}
+.map{position:relative;width:100%;margin:auto;aspect-ratio:1064/646}
+#drawing svg{display:block;width:100%;filter:drop-shadow(0 14px 10px #624c3020)}
+.north{position:absolute;width:6%;right:5%;top:6%}
+.pin{position:absolute;transform:translate(-50%,-50%);padding:0;min-width:44px;display:grid;place-items:center;z-index:1}
+.pin b,.letter{border-radius:50%;display:grid;place-items:center;background:#fffdf2;color:var(--ink);border:2px solid var(--ink);font-weight:700}
+.pin b{width:clamp(34px,3vw,47px);aspect-ratio:1;font-size:clamp(18px,1.6vw,25px);box-shadow:0 0 0 3px #fffdf2,0 5px 8px #122e3450}
+.pin:after{content:"";position:absolute;top:92%;width:2px;height:clamp(9px,1.5vw,24px);background:var(--ink);z-index:-1}
+.pin:hover{background:none}
+.pin:hover b,.pin[aria-pressed=true] b{box-shadow:0 0 0 3px #fffdf2,0 0 0 6px var(--ink)}
+.picked b,.letter.picked,.gold{background:var(--gold)}
+.legend{margin:0 4%;gap:18px;font-size:14px;flex-wrap:wrap;justify-content:flex-start}
+.legend span{gap:7px}
+.legend i{width:22px;height:14px;border:1px solid #696f63;transform:skew(-19deg)}
+.shade{background:repeating-linear-gradient(120deg,#8a8494 0 1px,#b5adad 1px 4px)}
+#snapshot{margin-left:auto;color:var(--muted)}
+#insight{margin:18px 4% 24px;border-top:1px solid #b8bead;padding-top:16px;min-height:65px;font-size:17px}
+#insight strong{font-family:Georgia,serif;font-size:20px}
+.desk{border-left:1px solid var(--line);padding:28px clamp(24px,2.3vw,38px);background:#fffef7}
+.budget,.head span,footer{font-size:14px;color:var(--muted)}
+.budget strong{color:var(--dark)}
+h1,h2,h3,p{margin:0}
+h1{font:normal clamp(36px,3vw,48px)/1.03 Georgia,serif;letter-spacing:-1.6px;margin:15px 0 12px;text-wrap:balance}
+h2{font-size:18px;letter-spacing:-.4px}
+#gain{color:#245549;font-size:16px}
+.compare,.riders{border-top:1px solid var(--line);padding-top:16px;margin-top:20px}
+.metric{margin:10px 0;font-size:14px}
+.metric b{float:right;font-size:16px}
+.track{height:8px;background:#eeeade;margin-top:5px}
+.track i{display:block;height:100%;background:#b07559}
+.metric:last-child i{background:#167467}
+.rider{display:flex;align-items:center;gap:10px;padding:7px 0;border-bottom:1px solid #e8e6d9}
+.rider button{display:flex;gap:10px;align-items:center;text-align:left;flex:1;padding:0;line-height:1.25}
+.rider small{display:block;color:var(--muted);font-weight:400;font-size:13px;margin-top:3px}
+.letter{width:30px;height:30px;font-size:15px;border-width:1.5px}
+input{border:1px solid #adb7ab;background:#fcfbf4;border-radius:5px;padding:8px 6px 8px 10px;width:76px;min-height:44px;font-weight:600}
+#robust{border:1px solid var(--ink);border-radius:5px;width:100%;margin-top:17px}
+#check{margin-top:10px;font-size:14px}
+footer{padding:15px 3%;border-top:1px solid var(--line)}
+dialog{width:min(94vw,590px);border:1px solid var(--ink);color:inherit;background:var(--paper);padding:26px}
+dialog::backdrop{background:#152e28a8}
+dialog button{float:right;text-decoration:underline}
+dialog h2{font:32px Georgia,serif}
+dialog p{margin:10px 0 18px}
+@media(min-width:1800px){body{border-inline:1px solid var(--line)}}
+@media(max-width:1050px){.bar{flex-wrap:wrap}.sun{font-size:13px}.legend{gap:10px}.times button{padding:0 11px}.map{margin:20px auto}.atlas{justify-content:center}}
+@media(max-width:900px){main{display:block}.desk{border:0;border-top:1px solid var(--line);padding:22px 5%}.map{margin:0}.subtitle{display:none}#insight{margin-bottom:16px}.bar{padding-top:14px}.rider{gap:7px}.compare,.riders{margin-top:15px}header{height:70px;gap:8px}.pin:after{height:9px}}
+@media(max-width:580px){.brand{font-size:26px;gap:4px;letter-spacing:-1px}.brand svg{width:33px}header button{font-size:13px;padding:0 6px}#reset svg{display:none}header{gap:3px;height:60px}.bar{justify-content:center}.times{width:100%}.times button{flex:auto}.sun{width:100%;justify-content:center}.sun svg{width:22px;height:22px}.sun b{display:inline}.pin b{width:29px;font-size:16px}.pin:after{height:7px;top:84%}.legend{justify-content:center;font-size:12px;gap:12px}.legend i{width:16px}.north{width:9%}#snapshot{display:none}#insight{margin-top:12px;padding-top:10px;font-size:15px}#insight strong{font-size:17px}h1{font-size:35px}.desk{padding-top:17px}.rider small{font-size:12px}footer{padding:14px 5%}}
+@media(max-width:365px){.brand svg{display:none}.brand{font-size:23px}.times button{font-size:14px}.desk h2{font-size:16px}}

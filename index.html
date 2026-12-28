@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ShadeShift · Transit shade planner</title>
+<link rel="stylesheet" href="style.css">
+<header>
+ <div class="brand"><svg width="52" height="46" viewBox="0 0 52 46" aria-hidden="true"><circle cx="26" cy="19" r="15" fill="#f37739"/><path fill="#164c46" d="M0 30L25 19L52 30L27 42Z"/><path fill="#fff7da" d="M8 30L30 21L34 23L12 32ZM17 34L39 25L43 27L21 36Z"/></svg>ShadeShift</div>
+ <span class="subtitle">Transit shade planner</span>
+ <button id="method">How it works</button>
+ <button id="reset"><svg viewBox="0 0 20 20" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 9a7 7 0 1 1 1 5M3 3v6h6"/></svg>Reset</button>
+</header>
+<main>
+ <section class="atlas" aria-label="Street map">
+  <div class="bar">
+   <div class="times" role="group" aria-label="Planning window">
+    <button id="morning" aria-pressed="true">09:00</button><button id="afternoon" aria-pressed="false">15:00</button><button id="both" aria-pressed="false">Both hours</button>
+   </div>
+   <div class="sun"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="8" fill="#f47d39"/><path d="M16 1v4m0 22v4M1 16h4m22 0h4M5 5l3 3m16 16 3 3M5 27l3-3M24 8l3-3" stroke="#cf602b" stroke-width="2"/></svg><span id="angles"></span></div>
+  </div>
+  <div class="map" id="map">
+   <div id="drawing"></div><div id="pins"></div>
+   <svg class="north" viewBox="0 0 54 68" aria-label="North points towards the top right" role="img"><text x="39" y="15" font-size="15" font-weight="bold" fill="currentColor">N</text><path d="M4 51L42 22L22 59L19 42Z" fill="#174c45"/><path d="M19 42L42 22L22 59Z" fill="#aab4a2"/></svg>
+  </div>
+  <div class="legend"><span><i class="gold"></i>New canopy</span><span><i class="shade"></i>Building shadow</span><span id="snapshot"></span></div>
+  <div id="insight" role="status"></div>
+ </section>
+ <section class="desk" aria-label="Plan and passenger counts">
+  <div class="budget"><span id="basis">Fixed budget</span><strong>2 canopies</strong></div>
+  <div aria-live="polite" aria-atomic="true"><h1 id="title"></h1><p id="gain"></p></div>
+  <section class="compare"><h2>Uncovered passenger-minutes</h2>
+   <div id="bars"></div>
+  </section>
+  <section class="riders">
+   <div class="head"><h2>Riders per hour</h2><span>6 min wait</span></div>
+   <div id="rows"></div>
+  </section>
+  <button id="robust" aria-expanded="false" aria-controls="check">Test rider counts ±20%</button>
+  <p id="check" hidden></p>
+ </section>
+</main>
+<footer>Illustrative block · Fictional ridership and sun angles · No measured heat or health outcomes</footer>
+<dialog id="info"><form method="dialog"><button>Close</button></form>
+<h2>How the plan works</h2>
+<p>Choose 09:00–10:00 or 15:00–16:00. Both hours chooses one permanent pair for the two windows together, with the same hourly rider counts. The two individual plans are alternatives.</p>
+<h3>Find the shade</h3>
+<p>For each building, project its roof onto level ground away from the sun. Shadow length equals height divided by the tangent of solar elevation. Azimuth is measured clockwise from north. Check each stop’s waiting point at the midpoint of every five-minute interval. The drawing shows one instant.</p>
+<h3>Count uncovered minutes</h3>
+<p>Multiply riders per hour by a six-minute wait and the fraction of samples in sunlight. Each new canopy is assumed to cover the entire waiting point. Compare all six pairs. Minimise uncovered minutes, then prefer more riders, then alphabetical stop order. Busiest first uses counts alone, with alphabetical ties.</p>
+<h3>Read the limits</h3>
+<p>These are illustrative inputs, not a city ranking. Trees, vehicles and awnings are decorative. The model excludes clouds, reflected heat, capacity, accessibility and construction constraints. Check actual shadows, rider needs and site feasibility before making investments.</p>
+</dialog>
+<script src="model.js"></script><script src="atlas.js"></script><script src="app.js"></script>
+</html>
